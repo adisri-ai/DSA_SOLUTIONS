@@ -9,7 +9,7 @@ int getProduct(int k) Returns the product of the last k numbers in the current l
 The test cases are generated so that, at any time, the product of any contiguous sequence of numbers will fit into a single 32-bit integer without overflowing.
 
 
-# Code (in C++)  
+# Code (in Python)  
 ```
 class ProductOfNumbers:
 
